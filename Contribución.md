@@ -26,3 +26,9 @@
 7.  Describe claramente los cambios que has realizado en el PR.
 
 Revisaremos tu PR lo antes posible. ¡Gracias por tu contribución!
+
+
+
+# Ramas y flujos de trabajo
+# Guia para contribuir
+# Formato de commits
