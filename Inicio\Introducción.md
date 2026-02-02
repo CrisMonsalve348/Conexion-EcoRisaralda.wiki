@@ -6,7 +6,7 @@
 
 ### Desarrollar una web que Permita al usuario visualizar y subir información acerca de sitios ecoturísticos de Risaralda. 
 
-### Objetivos Específicos
+# Objetivos Específicos
 
 - 
 -
