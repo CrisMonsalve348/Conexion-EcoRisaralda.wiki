@@ -1,7 +1,6 @@
-# **Modelos de Amenaza**
-## 6. Seguridad
+# Modelos de Amenaza
 
-### Medidas implementadas
+# Medidas implementadas
 
 | Medida           | Detalle                                                                 |
 |------------------|-------------------------------------------------------------------------|
@@ -11,7 +10,7 @@
 | **Protección**    | HTTPS obligatorio en producción, rate limiting y logs sin información sensible |
 | **Cifrado**       | Contraseñas cifradas con `bcrypt`; datos sensibles **nunca** se almacenan en logs |
 
-### Historias de seguridad
+# Historias de arquitectura de seguridad de software
 
 | Historia                                                                 | Actor        | Restricción                                     |
 |--------------------------------------------------------------------------|--------------|-------------------------------------------------|
