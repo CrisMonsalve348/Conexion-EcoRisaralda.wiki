@@ -6,4 +6,4 @@
 | Admin       | Administra usuarios, sitos, comentarios                                |
 
 # Flujos de sistema 
-# Demostraciones 
+# Demostraciones Capturas de pantalla
