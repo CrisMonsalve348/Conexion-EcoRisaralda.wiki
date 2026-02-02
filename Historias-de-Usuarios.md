@@ -1,4 +1,4 @@
-# Historias de Usuario
+
 
 | **ID** | **Nombre** | **Resumen** | **Responsable**|
 |--------|------------|-------------|-------------|
@@ -34,8 +34,7 @@
 |                       |- El usuario que se registre debe tener la opción de elegir cuales son sus preferencias para que el sitio le recomiende sitios Ecoturísticos de su gusto                                                                                                                              |
 |**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad                             |                                
 
-
-| Criterio    | Revisión  |
+| Criterio    | Revisión                                                      |
 |-------------|----------------------------------------------------------------|
 | Independiente | El registro es independiente de otras funciones de la página |
 | Negociable    | Está bien definida, pero hay posibilidad de cambios negociables |
