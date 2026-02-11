@@ -37,7 +37,7 @@ Se utiliza una arquitectura de tipo API REST, donde:
 - GitHub.
 - Codigo visual.
 - Laravel.
-- React.
+- React + Vite.
 
 # Mockup
 https://www.figma.com/design/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=0-1&t=D3zC53HEmEih4pNW-1
