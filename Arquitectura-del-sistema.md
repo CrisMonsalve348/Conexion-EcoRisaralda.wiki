@@ -41,4 +41,4 @@ Se utiliza una arquitectura de tipo API REST, donde:
 - React.
 
 # Mockup
-https://www.figma.com/design/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=7NJpklZtdSCWIHWx-1
+https://www.figma.com/design/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=0-1&t=D3zC53HEmEih4pNW-1
