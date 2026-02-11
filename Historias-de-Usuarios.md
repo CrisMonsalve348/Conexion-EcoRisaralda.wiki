@@ -2,7 +2,7 @@
 
 | **ID** | **Nombre** | **Resumen** | **Responsable**|
 |--------|------------|-------------|-------------|
-| HU001  | Registro de turistas | Como turista, quiero poder registrarme en la página web y la app móvil para acceder a información personalizada y guardar mis sitios favoritos. |Cristian David Monsalve|
+| HU001  | Registro de turistas | Como turista, quiero poder registrarme en la página web para acceder a información personalizada y guardar mis sitios favoritos. |Cristian David Monsalve|
 | HU002 | Visualización de sitios eco turísticos | Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. |Cristian David Monsalve|
 | HU003 | Filtros por categoría | Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco. |Cristian David Monsalve|
 | HU004 | Búsqueda de sitios eco turísticos |Como usuario, quiero poder buscar un sitio ecoturístico por nombre o ubicación para encontrarlo fácilmente. |Cristian David Monsalve|
@@ -12,14 +12,12 @@
 | HU008 | Guardar sitios favoritos | Como turista registrado, quiero poder guardar en una lista mis sitios ecoturísticos favoritos para acceder fácilmente a ellos después. |Jackeline Giraldo|
 | HU009 | Registro de Operadores Ecoturísticos | Como operador turístico, quiero poder registrarme en la plataforma para promocionar los sitios ecoturísticos que administro. |Jackeline Giraldo|
 | HU010 | Publicación de Eventos Ecoturísticos | Como operador turístico, quiero publicar eventos y actividades especiales relacionadas con los sitios ecoturísticos para atraer más visitantes. |Jackeline Giraldo|
-| HU011 | Compartir sitios eco turísticos en redes | Como usuario, quiero poder compartir información de los sitios ecoturísticos directamente en mis redes sociales para invitar a otros a conocerlos.| Cristian David Acevedo|
-| HU012 | Notificaciones personalizadas | Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.| Cristian David Acevedo|
-| HU013 | Multiplataforma (Web y Móvil) | Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.| Cristian David Acevedo|
-| HU014 | Accesibilidad e Inclusión | Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarse y disfrutar de los sitios ecoturísticos.| Cristian David Acevedo|
-| HU015 | Estadística de visitas | Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.| Cristian David Acevedo|
-| HU016 | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
-| HU017 | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
-| HU018 | Chatbots | Como usuario deseo comunicarme con el software para resolver dudas sobre la información o el funcionamiento del software. |Cristian David Acevedo|
+| HU011 | Notificaciones personalizadas | Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.| Cristian David Acevedo|
+| HU012 | Multiplataforma (Web y Móvil) | Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.| Cristian David Acevedo|
+| HU013 | Accesibilidad e Inclusión | Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarse y disfrutar de los sitios ecoturísticos.| Cristian David Acevedo|
+| HU014 | Estadística de visitas | Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.| Cristian David Acevedo|
+| HU015 | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
+| HU016 | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
 
 ## HU 01
 
@@ -157,9 +155,7 @@
 | Independiente |Es independiente porque no depende de otras funcionalidades ni módulos de la página para funcionar|
 | Negociable    |Hay posibilidad de ajustes en cuanto al cuerpo de la información se trata. |
 | Valiosa      |Tiene el valor de permitirle a un turista visualizar y conocer mejor el sitio ecoturístico de su interés.     |
-| Estimable    |Se estima un esfuerzo moderado en la implementación de la página web.
-Se estima un esfuerzo moderado en su implementación en la app móvil.
-|
+| Estimable    |Se estima un esfuerzo moderado en la implementación de la página web.|
 | Pequeña      |Puede llevarse a cabo en un sprint |
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
@@ -254,31 +250,7 @@ Se estima un esfuerzo moderado en su implementación en la app móvil.
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-
 ## HU 11
-
-
-| elemento               | descripción                                                                                                                 |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Compartir sitio en redes sociales| Como usuario, quiero poder compartir información de los sitios ecoturísticos directamente en mis redes sociales para invitar a otros a conocerlos.|                
-|                       |- Como usuario quiero que dentro de la pagina y aplicativo pueda tener la opción integrada de poder compartir de manera sencilla en mis redes sociales.|
-| **Criterios de aceptación**|- Como usuario quiero que exista un botón para copiar directamente la dirección web del sitio.|
-|                            |- Como usuario deseo que visualmente dentro de la página, sea sencillo poder identificar las opciones de compartido.|
-|                            |- Como usuario deseo que, al tener la red social de preferencia con la sesión iniciada, al darle la opción de compartir directamente con esa red social, me redirija a la página y se autocomplete la publicación con un formato por defecto.|                                                                                                                                         
-|**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad  |
-
-
-| Criterio    | Revisión  |
-|-------------|----------------------------------------------------------------|
-| Independiente |Es independiente ya que no se necesita una acción adicional dentro del sistema.|
-| Negociable    |Está bien definida, pero hay posibilidad de ajustes puntuales negociables|
-| Valiosa      |Tiene el valor de permitirle al usuario poder compartir los sitios deseables dentro de distintas redes sociales.|
-| Estimable    |Se estima un esfuerzo moderado debido a la implementación de publicaciones personalizadas que se brinda por defecto.|
-| Pequeña      | Lo suficientemente pequeña para llevarse a cabo en dos sprint |
-| Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
-
-
-## HU 12
 
 
 | elemento               | descripción                                                                                                                 |
@@ -301,7 +273,7 @@ Se estima un esfuerzo moderado en su implementación en la app móvil.
 | Pequeña      | Lo suficientemente pequeña para llevarse a cabo en dos sprint |
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
-## HU 13
+## HU 12
 
 
 | elemento               | descripción                                                                                                                 |
@@ -324,7 +296,7 @@ Se estima un esfuerzo moderado en su implementación en la app móvil.
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 14
+## HU 13
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -345,7 +317,7 @@ Se estima un esfuerzo moderado en su implementación en la app móvil.
 | Pequeña      | Lo suficientemente pequeña para llevarse a cabo en varios sprint. |
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
-## HU 15
+## HU 14
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
 |Estadísticas de visitas| Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.|               
@@ -366,7 +338,7 @@ Se estima un esfuerzo moderado en su implementación en la app móvil.
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 16
+## HU 15
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -391,7 +363,7 @@ Se estima un esfuerzo moderado en su implementación en la app móvil.
 
 
 
-## HU 17
+## HU 16
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -410,26 +382,4 @@ Se estima un esfuerzo moderado en su implementación en la app móvil.
 | Valiosa      |Tiene el valor de permitirle al usuario visualizar los sitios turísticos que encajen con sus interés, si realizan la respectiva encuesta. |
 | Estimable    |Se estima un esfuerzo moderado y un tiempo de implementación moderado, ya que hay que delimitar los periodos de actividad del evento para que la información pueda ser vista de una manera oportuna en ambas plataformas(web y móvil)|
 | Pequeña      | Lo suficientemente pequeña para llevarse a cabo en dos sprint |
-| Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
-
-## HU 18
-
-| elemento               | descripción                                                                                                                 |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Chatbot | Como usuario deseo comunicarme con el software para resolver dudas sobre la información o el funcionamiento del software.|                
-|                       |- Como usuario deseo un chat con un bot que me haga la preguntas y me proporcione las opciones de respuesta.|
-| **Criterios de aceptación**|- Como usuario deseo poder retroceder entre preguntas en tal caso de llegar a necesitarlo en caso de necesitar otras respuestas. |
-|                            |- Como usuario quiero poder usar el chatbot sin necesidad de registrarme |
-|                            |- Como Usuario quiero que el panel de preferencias se ajuste al tamaño de mi pantalla desde cualquier dispositivo.|                                                                                                                                         
-|**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad  |
-
-
-
-| Criterio    | Revisión  |
-|-------------|----------------------------------------------------------------|
-| Independiente | Es independiente ya que la sesión del chatbot estará hecha con preguntas predeterminas y una opción elegible y tampoco depende de registrarse  |
-| Negociable    |Está bien definida, pero hay posibilidad de ajustes puntuales en la que el chatbot le proporciona preguntas y respuestas al usuario|
-| Valiosa      |Tiene el valor de solucionarle las dudas frecuentes al usuario|
-| Estimable    |Se un esfuerzo bajo debido a lo limitada que será la forma de comunicación del bot al usuario limitándose siempre a preguntas y respuesta pre-programadas |
-| Pequeña      | Lo suficientemente pequeña para llevarse a cabo en un sprint |
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
