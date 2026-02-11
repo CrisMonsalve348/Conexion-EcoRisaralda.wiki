@@ -1,8 +1,9 @@
 # Requisitos previos
-- PHP 8.2+ (con extensiones: `mbstring`, `xml`, `curl`, `pdo`, `openssl`, `tokenizer`, `json`, `fileinfo`)
+- PHP 8.2+ 
 - Composer
 - MySQL 8.0
 - Git
+- React Vite
 
 
 # Clonación del repositorio
