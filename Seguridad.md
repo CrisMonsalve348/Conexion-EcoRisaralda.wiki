@@ -16,4 +16,3 @@
 |--------------------------------------------------------------------------|--------------|-------------------------------------------------|
 | Solo los administradores pueden eliminar destinos                         | Admin        | Ruta `DELETE /api/destinations/{id}` protegida  |
 | Los tokens de autenticación expiran tras 24 horas de inactividad         | Todos        | Sesión segura y rotación automática             |
-| Las reservas solo pueden ser canceladas por el turista o un administrador | Turista/Admin| Acción `DELETE /api/bookings/{id}` validada por rol |
