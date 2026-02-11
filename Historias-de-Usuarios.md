@@ -7,7 +7,7 @@
 | HU003 | Filtros por categoría | Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco. |Cristian David Monsalve|
 | HU004 | Búsqueda de sitios eco turísticos |Como usuario, quiero poder buscar un sitio ecoturístico por nombre o ubicación para encontrarlo fácilmente. |Cristian David Monsalve|
 | HU005 | Geolocalización de sitios eco turísticos | Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |Cristian David Monsalve|
-| HU006 | Detalles del sitio eco turístico| Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |Jackeline Giraldo|
+| HU006 | Detalles del sitio eco turístico| Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |Cristian David Acevedo|
 | HU007 | Calificación y comentarios| Como turista, quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité para ayudar a otros usuarios a tomar decisiones |Jackeline Giraldo|
 | HU008 | Guardar sitios favoritos | Como turista registrado, quiero poder guardar en una lista mis sitios ecoturísticos favoritos para acceder fácilmente a ellos después. |Jackeline Giraldo|
 | HU009 | Registro de Operadores Ecoturísticos | Como operador turístico, quiero poder registrarme en la plataforma para promocionar los sitios ecoturísticos que administro. |Jackeline Giraldo|
