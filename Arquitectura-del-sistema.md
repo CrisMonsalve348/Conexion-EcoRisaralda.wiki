@@ -20,9 +20,7 @@
 Se utiliza una arquitectura de tipo API REST, donde:
 
 - Frontend: Desarrollado en React.js
-
 - Backend: Desarrollado en Laravel
-
 - Base de datos: MySQL
 
 # Componetes principales
@@ -31,6 +29,7 @@ Se utiliza una arquitectura de tipo API REST, donde:
 - Perfil.
 - Pie de pagina.
 - Menu de accesibilidad.
+- formularios.
 
 # Tecnologias y herramientas usadas
 
