@@ -1,7 +1,7 @@
 
 # Diagramas Generales
 
-# Modelo de contexto
+## Modelo de contexto
 ![Modelo de contexto](https://github.com/chrisdacel/Proyecto_Formativo_ADSO3002085/blob/wiki_image/model%C3%B3%20%20de%20contexto.jpeg?raw=true)
 
 ## Diagrama funcional
