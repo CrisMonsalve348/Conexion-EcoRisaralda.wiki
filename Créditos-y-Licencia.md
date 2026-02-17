@@ -10,8 +10,48 @@
 # Licencias del proyecto
 
 ### Licencia principal
+El proyecto Conexión Eco Risaralda se distribuye bajo la licencia MIT (Massachusetts Institute of Technology License).
+
+Esta licencia permite:
+
+* Uso libre del software.
+
+* Modificación del código fuente.
+
+* Distribución del proyecto.
+
+* Uso comercial.
+
+Siempre que se conserve el aviso de derechos de autor y la licencia original.
 
 ### Licencias de dependencia
+El proyecto utiliza tecnologías y librerías de código abierto compatibles con la licencia principal:
+
+Backend
+
+* Laravel – Licencia MIT
+
+* Spatie Laravel Permission – Licencia MIT
+
+* Laravel Sanctum / JWT – Licencia MIT
+
+Frontend
+
+* React – Licencia MIT
+
+* React Router DOM – Licencia MIT
+
+* Axios – Licencia MIT
+
+* TailwindCSS – Licencia MIT
+
+* Vite – Licencia MIT
+
+* Leaflet – Licencia BSD-2-Clause
+
+* FontAwesome – Licencia libre para uso en proyectos open source
+
+Todas las dependencias utilizadas son compatibles con la licencia MIT y permiten su uso en proyectos académicos y comerciales.
 
 ### Consideraciones normativas
 El desarrollo del sistema tuvo en cuenta las siguientes buenas prácticas y lineamientos:
