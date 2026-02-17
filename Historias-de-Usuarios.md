@@ -14,10 +14,9 @@
 | HU010 | Publicación de Eventos Ecoturísticos | Como operador turístico, quiero publicar eventos y actividades especiales relacionadas con los sitios ecoturísticos para atraer más visitantes. |Jackeline Giraldo|
 | HU011 | Notificaciones personalizadas | Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.| Cristian David Acevedo|
 | HU012 | Multiplataforma (Web y Móvil) | Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.| Cristian David Acevedo|
-| HU013 | Accesibilidad e Inclusión | Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarse y disfrutar de los sitios ecoturísticos.| Cristian David Acevedo|
-| HU014 | Estadística de visitas | Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.| Cristian David Acevedo|
-| HU015 | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
-| HU016 | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
+| HU013 | Estadística de visitas | Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.| Cristian David Acevedo|
+| HU014 | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
+| HU015 | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
 
 ## HU 01
 
@@ -297,27 +296,6 @@
 
 
 ## HU 13
-
-| elemento               | descripción                                                                                                                 |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-|Accesibilidad e inclusión| Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarse y disfrutar de los sitios ecoturísticos.|               
-|                       |- Como usuario con discapacidad, quiero que las instrucciones para usar funciones especiales, sea de fácil acceso. |
-| **Criterios de aceptación**|- Como usuario con discapacidad, quiero que las instrucciones para usar funciones especiales, sea de fácil acceso.|
-|                            |- Como usuario discapacitado deseo que la accesibilidad sea acorde a mis necesidades, y no requiera un trabajo extra para su correcto funcionamiento.|
-|                            |- Como usuario discapacitado quiero que se me facilite la navegación y se me incluya en la personalización de preferencias.|                                                                                                                                         
-|**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad  |
-
-
-| Criterio    | Revisión  |
-|-------------|----------------------------------------------------------------|
-| Independiente |Es dependiente a los componentes y funcionalidades del software.|
-| Negociable    |Está bien definida, pero hay posibilidad de ajustes puntuales negociables|
-| Valiosa      |Tiene el valor de permitirle al usuario discapacitado el acceso a distintas herramientas que le permita y facilite la navegación dentro del software dependiendo de su condición.|
-| Estimable    |Se estima un esfuerzo alto, debido al soporte que se le debe dar a diferentes dispositivos.|
-| Pequeña      | Lo suficientemente pequeña para llevarse a cabo en varios sprint. |
-| Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
-
-## HU 14
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
 |Estadísticas de visitas| Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.|               
@@ -338,7 +316,7 @@
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 15
+## HU 14
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -363,7 +341,7 @@
 
 
 
-## HU 16
+## HU 15
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
