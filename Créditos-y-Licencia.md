@@ -69,6 +69,17 @@ El sistema no almacena datos sensibles innecesarios y cumple con prácticas bás
 # Referencias y proyectos relacionados
 
 ### Referencias normativas y tecnicas
+* Documentación oficial de Laravel.
+
+* Documentación oficial de React.
+
+* Documentación oficial de Vite.
+
+* Principios OWASP para seguridad en aplicaciones web.
+
+* Arquitectura REST para diseño de APIs.
+
+Estas fuentes sirvieron como base técnica para el diseño y desarrollo del sistema.
 
 ### Proyectos relacionados
 Existen diferentes plataformas de turismo digital que sirven como referencia conceptual para este proyecto, tales como:
