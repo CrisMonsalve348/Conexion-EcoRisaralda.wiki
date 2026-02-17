@@ -11,7 +11,8 @@ Servidor base (entorno local):
 `http://localhost:5173/api`
 
 # Documentación de End points(URL de la API)
-##Endpoint de Usuario Autenticado
+
+## Endpoint de Usuario Autenticado
 | Método                   | Endpoint       | Descripción                                       | Autenticación   |
 |--------------------------|----------------|---------------------------------------------------|-----------------|
 |GET                       | /users         |Retorna la información del usuario autenticado     | Sí (Token)      |
