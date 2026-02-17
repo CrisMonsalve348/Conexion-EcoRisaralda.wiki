@@ -25,7 +25,7 @@ Envía la información al sistema.
 
 Si los datos son válidos, el sistema crea la cuenta y permite iniciar sesión.
 
-## Inicio de Sesión
+### Inicio de Sesión
 
 El usuario ingresa su correo y contraseña.
 
