@@ -18,7 +18,7 @@
 | HU014 | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
 | HU015 | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
 
-## HU 01
+## HU001
 
 | Elemento               | Descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
