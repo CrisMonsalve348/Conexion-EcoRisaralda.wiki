@@ -1,22 +1,22 @@
 
 
 | **ID** | **Nombre** | **Resumen** | **Responsable**|
-|--------|------------|-------------|-------------|
+|--------|------------|-------------|----------------|
 | [HU001](#hu001)  | Registro de turistas | Como turista, quiero poder registrarme en la página web para acceder a información personalizada y guardar mis sitios favoritos. |Cristian David Monsalve|
-| HU002 | Visualización de sitios eco turísticos | Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. |Cristian David Monsalve|
-| HU003 | Filtros por categoría | Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco. |Cristian David Monsalve|
-| HU004 | Búsqueda de sitios eco turísticos |Como usuario, quiero poder buscar un sitio ecoturístico por nombre o ubicación para encontrarlo fácilmente. |Cristian David Monsalve|
-| HU005 | Geolocalización de sitios eco turísticos | Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |Cristian David Monsalve|
-| HU006 | Detalles del sitio eco turístico| Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |Cristian David Acevedo|
-| HU007 | Calificación y comentarios| Como turista, quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité para ayudar a otros usuarios a tomar decisiones |Jackeline Giraldo|
-| HU008 | Guardar sitios favoritos | Como turista registrado, quiero poder guardar en una lista mis sitios ecoturísticos favoritos para acceder fácilmente a ellos después. |Jackeline Giraldo|
-| HU009 | Registro de Operadores Ecoturísticos | Como operador turístico, quiero poder registrarme en la plataforma para promocionar los sitios ecoturísticos que administro. |Jackeline Giraldo|
-| HU010 | Publicación de Eventos Ecoturísticos | Como operador turístico, quiero publicar eventos y actividades especiales relacionadas con los sitios ecoturísticos para atraer más visitantes. |Jackeline Giraldo|
-| HU011 | Notificaciones personalizadas | Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.| Cristian David Acevedo|
-| HU012 | Multiplataforma (Web y Móvil) | Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.| Cristian David Acevedo|
-| HU013 | Estadística de visitas | Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.| Cristian David Acevedo|
-| HU014 | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
-| HU015 | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
+| [HU002](#hu002) | Visualización de sitios eco turísticos | Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. |Cristian David Monsalve|
+| [HU003](#hu003) | Preferencias del usuario | Como usuario, quiero poder seleccionar mis preferencias de turismo (ríos, montañas, senderismo, reservas naturales) para que la plataforma me recomiende y muestre sitios ecoturísticos acordes a mis intereses. | Cristian David Monsalve |
+| [HU004](#hu004) | Búsqueda de sitios eco turísticos |Como usuario, quiero poder buscar un sitio ecoturístico por nombre o ubicación para encontrarlo fácilmente. |Cristian David Monsalve|
+| [HU005](#hu005) | Geolocalización de sitios eco turísticos | Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |Cristian David Monsalve|
+| [HU006](#hu006) | Detalles del sitio eco turístico| Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |Cristian David Acevedo|
+| [HU007](#hu007) | Calificación y comentarios| Como turista, quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité para ayudar a otros usuarios a tomar decisiones |Jackeline Giraldo|
+| [HU008](#hu008) | Guardar sitios favoritos | Como turista registrado, quiero poder guardar en una lista mis sitios ecoturísticos favoritos para acceder fácilmente a ellos después. |Jackeline Giraldo|
+| [HU009](#hu009) | Registro de Operadores Ecoturísticos | Como operador turístico, quiero poder registrarme en la plataforma para promocionar los sitios ecoturísticos que administro. |Jackeline Giraldo|
+| [HU010](#hu010) | Publicación de Eventos Ecoturísticos | Como operador turístico, quiero publicar eventos y actividades especiales relacionadas con los sitios ecoturísticos para atraer más visitantes. |Jackeline Giraldo|
+| [HU011](#hu011) | Notificaciones personalizadas | Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.| Cristian David Acevedo|
+| [HU012](#hu012) | Multiplataforma (Web y Móvil) | Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.| Cristian David Acevedo|
+| [HU013](#hu013) | Estadística de visitas | Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.| Cristian David Acevedo|
+| [HU014](#hu014) | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
+| [HU015](#hu015) | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
 
 ## HU001
 
@@ -29,7 +29,7 @@
 |                       |- El usuario debe poder entrar a la información de sitios, barra de búsqueda y filtrado de contenido sin necesidad de registrarse.                                                                                                                                           |
 |                       |- El usuario registrado debe poder guardar sus sitios Ecoturísticos de su elección                                            |
 |                       |- El usuario que se registre debe tener la opción de elegir cuales son sus preferencias para que el sitio le recomiende sitios Ecoturísticos de su gusto                                                                                                                              |
-|**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad                             |                                
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="484" alt="Captura de pantalla 2026-03-18 160840" src="https://github.com/user-attachments/assets/7ddb9d1e-d7dc-4b6f-9587-025e1d499438" />    **Figura 1.** Prototipo de alta fidelidad del módulo de registro de usuarios.                                                           |                                
 
 | Criterio    | Revisión                                                      |
 |-------------|----------------------------------------------------------------|
@@ -41,7 +41,7 @@
 | Testeable    | Debe ser sujeto a pruebas, siendo fácilmente testeable |
 
 
-## HU 02
+## HU002
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -51,7 +51,7 @@
 |**Criterios de aceptación**|- Como usuario deseo encontrar información de los sitios ecoturísticos de todo Risaralda                                            |
 |                       |- Como usuario deseo poder guardar el sitio Ecoturístico que sea de mi preferencia                                                                                                                                           |
 |                       |- el usuario registrado debe tener acceso a un algoritmo que le ayude a decidir un destino según sus preferencias                                             |                                                                                                                            |
-|**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad                             |          
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="800" height="791" alt="Captura de pantalla 2026-03-18 162003" src="https://github.com/user-attachments/assets/b0762ad9-f135-4c4d-9b8e-8df74f71c1b4" /> <img width="798" height="800" alt="Captura de pantalla 2026-03-18 162157" src="https://github.com/user-attachments/assets/f559a23e-e052-402c-91fd-1cfc390750eb" /> <img width="798" height="296" alt="image" src="https://github.com/user-attachments/assets/5b43782f-f29a-41a2-8479-eaac7432cc9b" />      **Figura 2.** Prototipo de alta fidelidad del módulo de coleccion de sitios.|
 
 
 
@@ -64,13 +64,16 @@
 | Pequeña      | Es lo suficientemente pequeña para caber en un sprint |
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable  |
 
-## HU 03
+## HU003
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Filtros por categoría  | Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.                       |                |-----------------------|------------------------------------------------------------------------------------------------------------------------------|
-| **Criterios de aceptación**                      |- Como usuario quiero poder ingresar al catalogo de filtros sin necesidad de estar registrado en la página                          |
-|                       |- Como usuario quiero que el menú de filtros sea desplegable y se ajuste al tamaño de la pantalla                                                |
+| Preferencias del usuario | Como usuario, quiero poder seleccionar mis preferencias de turismo (ríos, montañas, senderismo, reservas naturales) para que la plataforma me recomiende y muestre sitios ecoturísticos acordes a mis intereses.                      |                |-----------------------|------------------------------------------------------------------------------------------------------------------------------|
+| **Criterios de aceptación**   |- El usuario debe poder seleccionar una o varias preferencias desde su perfil.                         |
+|                               |- El sistema debe guardar las preferencias seleccionadas por el usuario.                                       |
+|                               | - El sistema debe mostrar sitios recomendados basados en las preferencias del usuario. |
+|                               | - La sección de preferencias debe ser accesible únicamente para usuarios autenticados. |
+|                               | - La interfaz de selección debe ser clara, intuitiva y adaptable a dispositivos móviles y de escritorio. |
 |**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad                             |  
 |dependencias                                     |Una base de datos con la información de categorías de sitios ecoturísticos para filtrar el contenido|
 
@@ -89,7 +92,7 @@
 | Testeable    | Debe ser sujeto a pruebas, siendo fácilmente testeable      |
 
 
-## HU 04
+## HU004
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -117,7 +120,7 @@
 
 
 
-## HU 05
+## HU005
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -138,7 +141,7 @@
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 06
+## HU006
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -158,7 +161,7 @@
 | Pequeña      |Puede llevarse a cabo en un sprint |
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
-## HU 07
+## HU007
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -181,7 +184,7 @@
 
 
  
-## HU 08
+## HU008
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -205,7 +208,7 @@
 
 
 
-## HU 09
+## HU009
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -227,7 +230,7 @@
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 10
+## HU010
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -249,7 +252,7 @@
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 11
+## HU011
 
 
 | elemento               | descripción                                                                                                                 |
@@ -272,7 +275,7 @@
 | Pequeña      | Lo suficientemente pequeña para llevarse a cabo en dos sprint |
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
-## HU 12
+## HU012
 
 
 | elemento               | descripción                                                                                                                 |
@@ -295,7 +298,7 @@
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 13
+## HU013
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
 |Estadísticas de visitas| Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.|               
@@ -316,7 +319,7 @@
 | Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
 
 
-## HU 14
+## HU014
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -341,7 +344,7 @@
 
 
 
-## HU 15
+## HU015
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
