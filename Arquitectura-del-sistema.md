@@ -14,7 +14,8 @@
 ![Modelo de dominio](https://github.com/chrisdacel/Proyecto_Formativo_ADSO3002085/blob/wiki_image/modelo%20de%20dominio.jpeg?raw=true)
 
 ## Diagrama De Navegación
-![navegacion](https://github.com/chrisdacel/Proyecto_Formativo_ADSO3002085/blob/wiki_image/Modelo%20de%20Navegacion.jpg?raw=true)
+![Diagrama_de_Navegacion](https://github.com/user-attachments/assets/c3a8bf10-570e-4fc4-bd72-6b998da33199)
+
 
 # Estilo arquitectónico 
 Se utiliza una arquitectura de tipo API REST, donde:
