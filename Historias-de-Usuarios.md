@@ -14,9 +14,9 @@
 | [HU010](#hu010) | Publicación de Eventos Ecoturísticos | Como operador turístico, quiero publicar eventos y actividades especiales relacionadas con los sitios ecoturísticos para atraer más visitantes. |Jackeline Giraldo|
 | [HU011](#hu011) | Notificaciones personalizadas | Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.| Cristian David Acevedo|
 | [HU012](#hu012) | Multiplataforma (Web y Móvil) | Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.| Cristian David Acevedo|
-| [HU013](#hu013) | Estadística de visitas | Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.| Cristian David Acevedo|
-| [HU014](#hu014) | Apartado Populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir |Cristian David Monsalve|
-| [HU015](#hu015) | Publicación Eventos Ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados. |Jackeline Giraldo|
+| [HU013](#hu013) | Panel de estadísticas del operador | Como operador turístico, quiero visualizar estadísticas de mis sitios (visitas, favoritos, promedio de calificaciones y comentarios recientes) para analizar el rendimiento y mejorar la gestión de mis sitios ecoturísticos.| Cristian David Acevedo|
+| [HU014](#hu014) |Sección de recomendaciones | Como usuario, quiero visualizar recomendaciones de sitios ecoturísticos basadas en mis preferencias para descubrir lugares acordes a mis intereses. |Cristian David Monsalve|
+| [HU015](#hu015) | Perfil de usuario | Como usuario, quiero gestionar mi perfil personal (foto de perfil, nombre, apellido, correo, cambio de contraseña y eliminación de cuenta) para mantener mi información actualizada y controlar mi cuenta dentro de la plataforma. |Jackeline Giraldo|
 | [HU016](#hu016) | Panel de estadísticas administrativas | Como administrador, quiero visualizar indicadores generales del sistema (turistas activos, operadores activos, sitios activos y eventos activos) para conocer el estado de la plataforma y tomar decisiones administrativas. |Jackeline Giraldo|
 
 ## HU001
@@ -171,7 +171,7 @@
 | **Criterios de aceptación**|- Como usuario quiero poder escribir como mínimo reseñas de 50 caracteres                                   |
 |                       |- Como usuario quiero Las reseñas y calificaciones sean visibles y se ajusten a cualquier dispositivo                                            |
 |                       |- Como usuario Quiero poder calificar cada sitio Ecoturístico de 1 a 5 estrellas   |                                                                                                                                          |                      
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="1274" height="630" alt="image" src="https://github.com/user-attachments/assets/431af670-0f3c-4492-ae64-fe72bd3b0886" />  **Figura 7.** Prototipo de alta fidelidad del módulo de información del sitio turistíco seccion de comentarios y calificaciones.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="1274" height="605" alt="image" src="https://github.com/user-attachments/assets/431af670-0f3c-4492-ae64-fe72bd3b0886" />  **Figura 7.** Prototipo de alta fidelidad del módulo de información del sitio turistíco seccion de comentarios y calificaciones.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
 
 
 | Criterio    | Revisión  |
@@ -194,7 +194,7 @@
 | **Criterios de aceptación**|- Como usuario, quiero poder guardar mis sitios favoritos siempre y cuando esté registrado en el sistema|
 |                            |- Como usuario quiero que los sitios guardados se visualicen ajustándose al tamaño de la pantalla de una manera responsiva          |
 |                            |- Como Usuario quiero poder seleccionar los sitios que quiero guardar con un botón interactivo que lo haga posible |                                                                                                                                          |                      
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="1348" height="711" alt="image" src="https://github.com/user-attachments/assets/a710a6fd-bbfd-4fdb-b1dd-10c7180ab020" /> **Figura 8.** Prototipo de alta fidelidad del módulo de favoritos de sitios turistícos. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=177-101&t=EWAa1BaimCCRmE1B-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="1348" height="611" alt="image" src="https://github.com/user-attachments/assets/a710a6fd-bbfd-4fdb-b1dd-10c7180ab020" /> **Figura 8.** Prototipo de alta fidelidad del módulo de favoritos de sitios turistícos. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=177-101&t=EWAa1BaimCCRmE1B-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
 
 
 | Criterio    | Revisión  |
@@ -260,7 +260,7 @@
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-|Notificaciones personalizadas| Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.|                
+|Notificaciones personalizadas| Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.|   |-----------------------|------------------------------------------------------------------------------------------------------------------------------|              
 |                       |- Como usuario quiero visualizar la información en notificaciones concretas y directas.|
 | **Criterios de aceptación**|- Como usuario deseo que las notificaciones también sean acordes a mis gustos, que previamente han sido evaluados por medio de otras funciones del software.|
 |                            |- Como usuario quiero que las notificaciones personalizadas estén en orden de prioridad en el apartado donde se almacenen.|
@@ -283,7 +283,7 @@
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-|Multiplataforma (Web y Móvil)| Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.|               
+|Multiplataforma (Web y Móvil)| Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.|  |-----------------------|------------------------------------------------------------------------------------------------------------------------------|              
 |                       |- Como usuario quiero visualizar y acceder a todas las funciones del software por medio la pagina web y app móvil.|
 | **Criterios de aceptación**|- Como usuario quiero que la pagina web y la app móvil estén suficientemente optimizadas para que su compatibilidad sea acorde al dispositivo donde se esté accediendo.|
 |                            |- Como usuario quiero que no haya ninguna restricción de funcionalidad entre dispositivos.|
@@ -304,66 +304,85 @@
 ## HU013
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-|Estadísticas de visitas| Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.|               
-|                       |- Como administrador quiero utilizar los datos que me puede brindar las estadísticas para mejorar el algoritmo de personalización y preferencias.|
-| **Criterios de aceptación**|- Como administrador deseo acceder a los datos estadísticos para generar reportes periódicos que me permitan evaluar criterios.|
-|                            |- Como administrador quiero basarme en las estadísticas para facilitar la toma de decisiones.|
-|                            |- Como administrador quiero usar las estadísticas para dar relevancia a las tendencias del momento y mostrar al usuario las mejores opciones.|                                                                                                                                         
+| Panel de estadísticas del operador |  Como operador turístico, quiero visualizar estadísticas de mis sitios (visitas, favoritos, promedio de calificaciones y comentarios recientes) para analizar el rendimiento y mejorar la gestión de mis sitios ecoturísticos.|  |-----------------------|------------------------------------------------------------------------------------------------------------------------------|              
+|                            |- El operador debe poder visualizar la cantidad de visitas de sus sitios.|
+| **Criterios de aceptación**|- El operador debe poder visualizar la cantidad de sitios marcados como favoritos. |
+|                            |- El operador debe poder visualizar el promedio de calificaciones de sus sitios.|
+|                            | - El sistema debe mostrar los comentarios más recientes (máximo 6). |
+|                            | - La información debe mostrarse de forma clara en el panel de estadísticas. |
+|                            | - Los datos deben corresponder únicamente a los sitios del operador autenticado. |
+|                            | - La interfaz debe ser adaptable a dispositivos móviles y de escritorio. |                                                                                                                                        
 |**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="520" alt="image" src="https://github.com/user-attachments/assets/6b9614eb-aa81-44b1-a43a-6ca16ddacf57" /> **Figura 13.** Prototipo de alta fidelidad del módulo panel de estadisticas. [Ver protoripo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=131-595&t=2C0icjl082I3c1Pv-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
+| Dependencias | Base de datos con información de visitas, favoritos, calificaciones y comentarios. |
+| | Sistema de autenticación y control de roles (operador). |
+| | Relación entre operador y sus sitios ecoturísticos. |
 
-| Criterio    | Revisión  |
-|-------------|----------------------------------------------------------------|
-| Independiente |Es dependiente al software, ya que se genera mediante su vida útil.|
-| Negociable    |Está bien definida, pero hay posibilidad de ajustes puntuales negociables|
-| Valiosa      |Tiene el valor de permitirle al administrador el uso de datos estadísticos para complementar diferentes funciones y tomar mejores decisiones.|
-| Estimable    |Se estima un esfuerzo bajo a moderado ya que existen muchas herramientas y tecnologías que facilitan la recopilación de datos.|
-| Pequeña      | Lo suficientemente pequeña para llevarse a cabo en un sprint.|
-| Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
+| Criterio | Revisión |
+|----------|----------|
+| Independiente | Depende del sistema de autenticación y de la existencia de datos asociados a los sitios del operador. |
+| Negociable | Puede ampliarse con nuevas métricas o visualizaciones (gráficas, reportes, etc.). |
+| Valiosa | Permite al operador analizar el rendimiento de sus sitios y tomar decisiones para mejorar su visibilidad. |
+| Estimable | Se estima un esfuerzo medio debido a la consulta y procesamiento de datos estadísticos. |
+| Pequeña | Puede desarrollarse en uno o dos sprints. |
+| Testeable | Se valida verificando que los datos correspondan correctamente a los sitios del operador. |
 
 
 ## HU014
 
 | elemento               | descripción                                                                                                                 |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Apartado de populares | Como usuario, quiero ver cuales son los sitios Eco Turísticos más populares del momento en una de las sesiones del aplicativo para poder guiarme de las opinión acerca de ese sitio y decidir un lugar al donde ir|                
-|                       |- Como usuario quiero que la sesión donde se muestran los eventos sea ajustable a la pantalla de cualquier dispositivo |
-| **Criterios de aceptación**|- Como usuario quiero que el apartado de populares se vea en una sesión al principio de la visualización de sitios Eco turísticos |
-|                            |- Como usuario quiero que el apartado de populares se actualice según la época y los sitios eco turísticos que vayan siendo más visitados|
-|                            |- Como usuario quiero, que cada sitio Eco turístico popular tenga una imagen, nombre, información breve y ubicación visible antes de clickear en él |                                                                                                                                         
-|**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad  |
+| Sección de recomendaciones | Como usuario, quiero visualizar recomendaciones de sitios ecoturísticos basadas en mis preferencias para descubrir lugares acordes a mis intereses.|                
+|                            |- El usuario autenticado debe visualizar una sección de recomendaciones. |
+| **Criterios de aceptación**| - El sistema debe mostrar sitios basados en las preferencias seleccionadas por el usuario. |
+|                            | - Cada sitio recomendado debe mostrar imagen, nombre, información breve y ubicación. |
+|                            | - La sección debe ser visible en la página principal o en la colección. |
+|                            | - La interfaz debe adaptarse a dispositivos móviles y de escritorio. |
+|                            | - Si el usuario no tiene preferencias configuradas, el sistema debe mostrar recomendaciones generales. |                                                                                                                                    
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="453" alt="image" src="https://github.com/user-attachments/assets/73776415-7cd9-45fd-8cd3-52158b3c0d2f"/> **Figura 14.** Prototipo de alta fidelidad del módulo colección sección de recomendaciones. [Ver protitipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=150-2&t=fCommxHFkBhbiRLp-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
+| Dependencias | | Sistema de autenticación de usuarios. |
+| | Módulo de preferencias del usuario. |
+| | Base de datos de sitios ecoturísticos. |
+| | Lógica de recomendación basada en preferencias. |
+
 
 
 | Criterio    | Revisión  |
 |-------------|----------------------------------------------------------------|
-| Independiente | El usuario no necesita registrarse para ver el apartado de populares, por parte del desarrollo depende de un sistema que detecte cuales son los sitios eco turísticos más populares del momento  |
-| Negociable    | Está bien definida, pero hay posibilidad de ajustes puntuales negociables|
-| Valiosa      |Tiene el valor de permitirle al usuario saber cuales son los sitios Eco turísticos más populares y en los que es más probable que encontrará eventos sociales de su interés |
-| Estimable    |Se estima un esfuerzo moderadamente alto debido a implementación de sistema que detecte la popularidad de los sitios Ecoturísticos |
-| Pequeña      | Lo suficientemente pequeña para llevarse a cabo en un sprint |
-| Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
+| Independiente | Depende del sistema de preferencias del usuario y de la base de datos de sitios. |
+| Negociable | Puede mejorarse con algoritmos más avanzados de recomendación en el futuro. |
+| Valiosa | Permite al usuario descubrir sitios relevantes sin necesidad de buscarlos manualmente. |
+| Estimable | Se estima un esfuerzo medio debido a la implementación de lógica de recomendación. |
+| Pequeña | Puede desarrollarse en uno o dos sprints. |
+| Testeable | Se valida verificando que las recomendaciones correspondan a las preferencias del usuario. |
 
 
 ## HU015
 
-| elemento               | descripción                                                                                                                 |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Publicación de eventos ecoturísticos | Como usuario quiero tener la opción de personalizar mis preferencias y página de inicio, donde las sugerencias dentro del software, sea basado en mis gustos o sitios visitados.|                |-----------------------|------------------------------------------------------------------------------------------------------------------------------|
-|                       |-Como Usuario, quiero poder seleccionar más de una categoría si se adapta a mis preferencias. |
-| **Criterios de aceptación**|- Como Usuario, quiero poder visualizar sitios ecoturísticos relacionados con mis preferencias en la página principal.|
-|                            |- Como Usuario, quiero poder acceder al panel de preferencias solo si estoy registrado en el sistema, permitiéndome saltar el proceso si así lo considero.|
-|                            |- Como Usuario quiero que el panel de preferencias se ajuste al tamaño de mi pantalla desde cualquier dispositivo.|                                                                                                                                         
-|**Prototipo de información detallado de sitios Ecoturísticos**|                                   prototipo de alta fidelidad  |
+| Elemento | Descripción |
+|----------|-------------|
+| Perfil de usuario | Como usuario, quiero gestionar mi perfil personal (foto de perfil, nombre, apellido, correo, cambio de contraseña y eliminación de cuenta) para mantener mi información actualizada y controlar mi cuenta dentro de la plataforma. |  |-----------------------|------------------------------------------------------------------------------------------------------------------------------|
+|                             | - El usuario debe poder visualizar su información personal (nombre, apellido y correo). |
+| **Criterios de aceptación** | - El usuario debe poder actualizar su foto de perfil. |
+|                             | - El usuario debe poder editar su información personal. |
+|                             | - El usuario debe poder cambiar su contraseña de forma segura. |
+|                             | - El usuario debe poder eliminar su cuenta. |
+|                             | - El acceso al perfil debe estar disponible únicamente para usuarios autenticados. |
+|                             | - La interfaz debe adaptarse a dispositivos móviles y de escritorio. |
+| **Prototipo de información detallado de sitios Ecoturísticos** | <img width="900" height="657" alt="image" src="https://github.com/user-attachments/assets/7cfdfd71-e0b1-4a6e-8044-fe1219d8635b" /> **Figura 15.** Prototipo de alta fidelidad del módulo de perfil de usuario. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=151-636&t=JqRGgp6Ciqsxe0Si-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| Dependencias  | Sistema de autenticación de usuarios. |
+|               | Base de datos de usuarios. |
+|               | Módulo de actualización de información y gestión de cuenta. |
 
+---
 
-| Criterio    | Revisión  |
-|-------------|----------------------------------------------------------------|
-| Independiente | No es independiente ya que dependen otras funciones como el registro y el ingreso de la página. |
-| Negociable    |Está bien definida, pero hay posibilidad de ajustes puntuales en la forma en que se muestra la información y se seleccionan los campos en ella, para posteriormente ser mostrada|
-| Valiosa      |Tiene el valor de permitirle al usuario visualizar los sitios turísticos que encajen con sus interés, si realizan la respectiva encuesta. |
-| Estimable    |Se estima un esfuerzo moderado y un tiempo de implementación moderado, ya que hay que delimitar los periodos de actividad del evento para que la información pueda ser vista de una manera oportuna en ambas plataformas(web y móvil)|
-| Pequeña      | Lo suficientemente pequeña para llevarse a cabo en dos sprint |
-| Testeable    |Debe ser sujeto a pruebas, siendo fácilmente testeable     |
-
+| Criterio | Revisión |
+|----------|----------|
+| Independiente | Depende del sistema de autenticación para acceder a la información del usuario. |
+| Negociable | Puede ampliarse con nuevas opciones de personalización del perfil. |
+| Valiosa | Permite al usuario gestionar su información personal y mantener el control de su cuenta. |
+| Estimable | Se estima un esfuerzo medio debido a la implementación de edición de datos y seguridad en contraseñas. |
+| Pequeña | Puede desarrollarse en uno o dos sprints. |
+| Testeable | Se valida verificando la actualización correcta de los datos y el funcionamiento de cambio de contraseña y eliminación de cuenta. |
 
 ## HU016
 
