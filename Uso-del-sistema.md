@@ -89,6 +89,3 @@ Puede:
 * Recibir notificaciones.
 
 * Gestionar su perfil personal.
-
-# Flujos de sistema 
-# Demostraciones Capturas de pantalla
