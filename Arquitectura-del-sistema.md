@@ -34,7 +34,7 @@ Se utiliza una arquitectura de tipo API REST, donde:
 
 # Tecnologias y herramientas usadas
 
-- MYQSL.
+- MYSQL.
 - GitHub.
 - Codigo visual.
 - Laravel.
