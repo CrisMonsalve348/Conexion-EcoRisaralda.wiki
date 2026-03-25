@@ -36,7 +36,7 @@ Se utiliza una arquitectura de tipo API REST, donde:
 
 - MYSQL.
 - GitHub.
-- Codigo visual.
+- Visual Code.
 - Laravel.
 - React + Vite.
 
