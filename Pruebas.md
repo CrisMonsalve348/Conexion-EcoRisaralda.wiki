@@ -1,3 +1,17 @@
+
+# Ejecución de pruebas
+
+Para validar el funcionamiento del sistema, se pueden ejecutar las pruebas automatizadas tanto en el frontend como en el backend mediante los siguientes comandos:
+
+**Frontend (React)**
+
+``npm test``
+
+**Backend (Laravel)**
+
+``php artisan test``
+
+Estos comandos permitenejecutar las pruebas unitarias, de componentes e integración definidas en el sistema.
 # Tipo de pruebas Realizadas
 
 ## Pruebas Unitarias
