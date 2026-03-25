@@ -1,10 +1,3 @@
-# **Hipótesis**
-# **Pruebas Realizadas**
-# **Métricas Recolectadas**
-# **Conclusiones**
-# **Mejoras de Propuestas**
-
-
 # Hipótesis
 
 Se planteó la siguiente hipótesis:
