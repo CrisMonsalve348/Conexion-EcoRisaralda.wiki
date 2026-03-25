@@ -8,4 +8,5 @@ Este manual está dirigido a los usuarios finales del sistema, donde se explica 
 
 Este documento contiene la arquitectura del sistema, tecnologías utilizadas, estructura del código, base de datos y configuraciones necesarias.
 
+[Manual Técnico Conexión-EcoRisaralda.pdf](https://github.com/user-attachments/files/26249848/Manual.Tecnico.Conexion-EcoRisaralda.pdf)
 
