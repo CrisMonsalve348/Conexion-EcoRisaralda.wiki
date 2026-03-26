@@ -142,4 +142,22 @@ Se ajustaron los tests para aceptar el código ``200``, alineándose con la lóg
 * Se logró una cobertura completa de pruebas funcionales en las principales funcionalidades del sistema.
 * Todas las pruebas automatizadas fueron superadas exitosamente.
 * Se garantizó la estabilidad del sistema en escenarios de uso real.
-* Se corrigieron errores críticos antes del despliegue.
+* Se corrigieron errores críticos antes del despliegue.### Usuarios de prueba
+
+Estas credenciales son únicamente para pruebas en entorno de desarrollo o demostración.
+
+Para la ejecución de pruebas funcionales y validación de los diferentes roles del sistema, se utilizaron los siguientes usuarios:
+
+--------------------------------------------------------------------
+| Rol       | Correo                    | Contraseña               |
+|-----------|---------------------------|--------------------------|
+| Admin     | admin@ecorisaralda.com    | ecorisaralda123          |
+| Operador  | test@example.com          | password123              |
+| Turista   | test2@example.com         | password123              |
+--------------------------------------------------------------------
+
+**Descripción de roles**
+
+* Admin: Acceso completo al sistema, gestión de usuarios y configuración general.
+* Operador: Gestión de contenido como eventos y sitios turísticos.
+* Turista: Usuario final que navega, consulta información y utiliza las funcionalidades del sistema.
