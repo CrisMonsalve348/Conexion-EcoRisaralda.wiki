@@ -16,7 +16,7 @@
 | [HU012](#hu012) | Multiplataforma (Web y Móvil) | Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.| Cristian Acevedo/Cristian Monsalve|
 | [HU013](#hu013) | Panel de estadísticas del operador | Como operador turístico, quiero visualizar estadísticas de mis sitios (visitas, favoritos, promedio de calificaciones y comentarios recientes) para analizar el rendimiento y mejorar la gestión de mis sitios ecoturísticos.| Cristian Acevedo/Cristian Monsalve|
 | [HU014](#hu014) |Sección de recomendaciones | Como usuario, quiero visualizar recomendaciones de sitios ecoturísticos basadas en mis preferencias para descubrir lugares acordes a mis intereses. |Cristian Acevedo/Cristian Monsalve|
-| [HU015](#hu015) | Perfil de usuario | Como usuario, quiero gestionar mi perfil personal (foto de perfil, nombre, apellido, correo, cambio de contraseña y eliminación de cuenta) para mantener mi información actualizada y controlar mi cuenta dentro de la plataforma. |Cristian Acevedo/Cristian Monsalve|
+| [HU015](#hu015) | Perfil de usuario | Como usuario, quiero gestionar mi perfil personal (foto de perfil, nombre, apellido, cambio de contraseña y eliminación de cuenta) para mantener mi información actualizada y controlar mi cuenta dentro de la plataforma. |Cristian Acevedo/Cristian Monsalve|
 | [HU016](#hu016) | Panel de estadísticas administrativas | Como administrador, quiero visualizar indicadores generales del sistema (turistas activos, operadores activos, sitios activos y eventos activos) para conocer el estado de la plataforma y tomar decisiones administrativas. |Cristian Acevedo/Cristian Monsalve|
 
 ## HU001
