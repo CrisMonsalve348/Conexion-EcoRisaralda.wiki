@@ -2,7 +2,7 @@
 
 | **ID** | **Nombre** | **Resumen** | **Responsable**|
 |--------|------------|-------------|----------------|
-| [HU001](#hu001)  | Registro de turistas | Como turista, quiero poder registrarme en la página web para acceder a información personalizada y guardar mis sitios favoritos. |Cristian David Monsalve|
+| [HU001](#hu001)  | Registro de turistas | Como turista, quiero poder registrarme en la página web para acceder a información personalizada. |Cristian David Monsalve/Cristian Acevedo|
 | [HU002](#hu002) | Visualización de sitios ecoturísticos | Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. |Cristian David Monsalve|
 | [HU003](#hu003) | Preferencias del usuario | Como usuario, quiero poder seleccionar mis preferencias de turismo (ríos, montañas, senderismo, reservas naturales) para que la plataforma me recomiende y muestre sitios ecoturísticos acordes a mis intereses. | Cristian David Monsalve |
 | [HU004](#hu004) | Búsqueda de sitios eco turísticos |Como usuario, quiero poder buscar un sitio ecoturístico por nombre o ubicación para encontrarlo fácilmente. |Cristian David Monsalve|
