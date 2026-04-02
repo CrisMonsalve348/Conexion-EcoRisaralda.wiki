@@ -1,4 +1,4 @@
-## Contribuciones
+
 
 ¡Agradecemos las contribuciones a este proyecto! Si deseas colaborar, por favor sigue estas directrices:
 
