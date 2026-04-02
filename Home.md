@@ -2,7 +2,7 @@
 
 <div align="center">
 
-El sistema es una plataforma web de gestión y visualización de sitios turísticos.
+El sistema es una plataforma web de gestión y visualización de sitios turísticos.  
 Permite la interacción de tres tipos de usuarios: Administrador, Operador y Turista, cada uno con permisos y funcionalidades específicas.
 
 El acceso al sistema se realiza mediante autenticación con usuario y contraseña, permitiendo registro previo para nuevos usuarios.
@@ -13,32 +13,34 @@ El acceso al sistema se realiza mediante autenticación con usuario y contraseñ
 
 ### Documentación oficial del proyecto
 
-<img width="1440" height="620" alt="Captura de pantalla 2026-03-18 152312" src="https://github.com/user-attachments/assets/924127a1-4bd5-46b7-a880-077d879adf78" />
-
+<!-- Imagen optimizada -->
+<img src="https://github.com/user-attachments/assets/924127a1-4bd5-46b7-a880-077d879adf78" 
+     alt="Captura del sistema" 
+     style="width:100%; max-width:1400px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.15);" />
 
 ---
 
-<table>
+<table style="width:100%;">
   <tr>
-    <td align="center" width="33%">
-      <img src="https://img.icons8.com/ios/100/2d6a4f/settings--v1.png" width="60"/>
-      <br/>
+    <td align="center" width="33%" style="padding:20px;">
+      <img src="https://img.icons8.com/ios/100/2d6a4f/settings--v1.png" width="70"/>
+      <br/><br/>
       <strong>Administrador</strong>
-      <br/>
+      <br/><br/>
       Gestión completa del sistema y permisos avanzados.
     </td>
-    <td align="center" width="33%">
-      <img src="https://img.icons8.com/ios/100/2d6a4f/map--v1.png" width="60"/>
-      <br/>
+    <td align="center" width="33%" style="padding:20px;">
+      <img src="https://img.icons8.com/ios/100/2d6a4f/map--v1.png" width="70"/>
+      <br/><br/>
       <strong>Operador</strong>
-      <br/>
-      Gestion de sus propios sitios y estadisticas.
+      <br/><br/>
+      Gestión de sus propios sitios y estadísticas.
     </td>
-    <td align="center" width="33%">
-      <img width="75" alt="icons8-turismo-50" src="https://github.com/user-attachments/assets/65ba8fe0-6514-41c1-b08f-1478f0bf33ca" />
-      <br/>
+    <td align="center" width="33%" style="padding:20px;">
+      <img src="https://github.com/user-attachments/assets/65ba8fe0-6514-41c1-b08f-1478f0bf33ca" width="80"/>
+      <br/><br/>
       <strong>Turista</strong>
-      <br/>
+      <br/><br/>
       Acceso público a rutas, flora y fauna locales.
     </td>
   </tr>
