@@ -30,7 +30,7 @@
 |                       |- El usuario debe poder entrar a la información de sitios, barra de búsqueda y filtrado de contenido sin necesidad de registrarse.                                                                                                                                           |
 |                       |- El usuario registrado debe poder guardar sus sitios Ecoturísticos de su elección                                            |
 |                       |- El usuario que se registre debe tener la opción de elegir cuales son sus preferencias para que el sitio le recomiende sitios Ecoturísticos de su gusto                                                                                                                              |
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="484" alt="Captura de pantalla 2026-03-18 160840" src="https://github.com/user-attachments/assets/7ddb9d1e-d7dc-4b6f-9587-025e1d499438" />    **Figura 1.** Prototipo de alta fidelidad del módulo de registro de usuarios.                                                           |                                
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="Captura de pantalla 2026-03-18 160840" src="https://github.com/user-attachments/assets/7ddb9d1e-d7dc-4b6f-9587-025e1d499438" />    **Figura 1.** Prototipo de alta fidelidad del módulo de registro de usuarios.                                                           |                                
 
 | Criterio    | Revisión                                                      |
 |-------------|----------------------------------------------------------------|
@@ -75,7 +75,7 @@
 |                               | - El sistema debe mostrar sitios recomendados basados en las preferencias del usuario. |
 |                               | - La sección de preferencias debe ser accesible únicamente para usuarios autenticados. |
 |                               | - La interfaz de selección debe ser clara, intuitiva y adaptable a dispositivos móviles y de escritorio. |
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="500" alt="Captura de pantalla 2026-03-19 075341" src="https://github.com/user-attachments/assets/4e568574-8ddd-4e8d-8f9c-4fd8990bd274" /> **Figura 3.** Prototipo de alta fidelidad del módulo de selección de preferencias del usuario.             |  
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="Captura de pantalla 2026-03-19 075341" src="https://github.com/user-attachments/assets/4e568574-8ddd-4e8d-8f9c-4fd8990bd274" /> **Figura 3.** Prototipo de alta fidelidad del módulo de selección de preferencias del usuario.             |  
 |dependencias                                     |Una base de datos con la información de categorías de sitios ecoturísticos para filtrar el contenido|
 |                                                 | Sistema de autenticación de usuarios. |
 |                                                 | Lógica de recomendación basada en preferencias. |
@@ -100,12 +100,9 @@
 |                       |- Como usuario quiero que el tamaño de el buscador se ajuste al tamaño de la pantalla                                              |
 |**Criterios de aceptación**|- Como usuario quiero que se pueda usar el buscador de forma sencilla desde cualquier dispositivo                                            |
 |                       |- Como usuario deseo que el buscador muestre las sugerencias de los sitios ecoturísticos acorde a las letras que vaya escribiendo                                                                                                                                     |                                                                                                                                                                        
-|**Prototipo de información detallado de sitios Ecoturísticos**|  <img width="900" height="484" alt="Captura de pantalla 2026-03-19 080151" src="https://github.com/user-attachments/assets/2bd69bc0-c328-48ac-b4ee-3ff4347e9ac2" />  **Figura 4.** Prototipo de alta fidelidad del módulo de colección de sitios con el buscador.                            |          
+|**Prototipo de información detallado de sitios Ecoturísticos**|  <img width="100%" alt="Captura de pantalla 2026-03-19 080151" src="https://github.com/user-attachments/assets/2bd69bc0-c328-48ac-b4ee-3ff4347e9ac2" />  **Figura 4.** Prototipo de alta fidelidad del módulo de colección de sitios con el buscador.                            |          
 |dependencias                                     |Una base de datos con la información de sitios ecoturísticos para buscar  el contenido              |
 
-
-
-  
 
 
 | Criterio    | Revisión  |
@@ -128,7 +125,7 @@
 |                       |-- Como usuario quiero que los mapas se ajusten al tamaño de la pantalla                                             |
 |**Criterios de aceptación**|- Como usuario quiero que los mapas san fácilmente visualizables desde cualquier dispositivo                                            |
 |                       |- Como usuario deseo que los mapas sean amplios e interactivos con un amplio espacio de movilización                                                                                                                                            |                                           |                                                                                                                            
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="484" alt="Captura de pantalla 2026-03-19 080846" src="https://github.com/user-attachments/assets/07b929a0-62c7-4770-9e4d-5c4f52d222f9" />   **Figura 5.** Prototipo de alta fidelidad del módulo de colección de sitios con la seccion mapa interactivo.                  |   
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="Captura de pantalla 2026-03-19 080846" src="https://github.com/user-attachments/assets/07b929a0-62c7-4770-9e4d-5c4f52d222f9" />   **Figura 5.** Prototipo de alta fidelidad del módulo de colección de sitios con la seccion mapa interactivo.                  |   
 
 | Criterio    | Revisión  |
 |-------------|----------------------------------------------------------------|
@@ -151,7 +148,7 @@
 | | - La vista debe incluir imágenes representativas del sitio. |
 | | - La interfaz debe ser adaptable a dispositivos móviles y de escritorio. |
 | | - El usuario debe poder visualizar la ubicación del sitio mediante un mapa integrado. ||                                                                                                                            
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="805" height="800" alt="Captura de pantalla 2026-03-19 081401" src="https://github.com/user-attachments/assets/766b2743-2aeb-4745-822c-3e0b6ddceaf0" /> <img width="800" height="825" alt="Captura de pantalla 2026-03-19 082958" src="https://github.com/user-attachments/assets/94fad95b-7ba7-471e-b364-5c6490f8b7ee" /> <img width="800" height="419" alt="Captura de pantalla 2026-03-19 083229" src="https://github.com/user-attachments/assets/4c0f6d9e-b273-431e-87e4-53b39b981a85" /> **Figura 6.** Prototipo de alta fidelidad del módulo de información del sitio turistíco.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |          
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="Captura de pantalla 2026-04-06 223357" src="https://github.com/user-attachments/assets/47ce870c-802d-4837-9d2f-cf68d0557be9" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223622" src="https://github.com/user-attachments/assets/5c1c17fc-b571-451b-9044-2f6c9c9b5077" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223638" src="https://github.com/user-attachments/assets/1369230d-4ed1-4d1b-9017-86b1af539e94" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223651" src="https://github.com/user-attachments/assets/d7f2525a-4b89-4d9d-82a6-bd7efd14c704" /> **Figura 6.** Prototipo de alta fidelidad del módulo de información del sitio turistíco.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |          
 
 | Criterio    | Revisión  |
 |-------------|----------------------------------------------------------------|
@@ -171,7 +168,7 @@
 | **Criterios de aceptación**|- Como usuario quiero poder escribir como mínimo reseñas de 50 caracteres                                   |
 |                       |- Como usuario quiero Las reseñas y calificaciones sean visibles y se ajusten a cualquier dispositivo                                            |
 |                       |- Como usuario Quiero poder calificar cada sitio Ecoturístico de 1 a 5 estrellas   |                                                                                                                                          |                      
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="1274" height="605" alt="image" src="https://github.com/user-attachments/assets/431af670-0f3c-4492-ae64-fe72bd3b0886" />  **Figura 7.** Prototipo de alta fidelidad del módulo de información del sitio turistíco seccion de comentarios y calificaciones.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/431af670-0f3c-4492-ae64-fe72bd3b0886" />  **Figura 7.** Prototipo de alta fidelidad del módulo de información del sitio turistíco seccion de comentarios y calificaciones.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
 
 
 | Criterio    | Revisión  |
@@ -194,7 +191,7 @@
 | **Criterios de aceptación**|- Como usuario, quiero poder guardar mis sitios favoritos siempre y cuando esté registrado en el sistema|
 |                            |- Como usuario quiero que los sitios guardados se visualicen ajustándose al tamaño de la pantalla de una manera responsiva          |
 |                            |- Como Usuario quiero poder seleccionar los sitios que quiero guardar con un botón interactivo que lo haga posible |                                                                                                                                          |                      
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="1348" height="611" alt="image" src="https://github.com/user-attachments/assets/a710a6fd-bbfd-4fdb-b1dd-10c7180ab020" /> **Figura 8.** Prototipo de alta fidelidad del módulo de favoritos de sitios turistícos. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=177-101&t=EWAa1BaimCCRmE1B-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a710a6fd-bbfd-4fdb-b1dd-10c7180ab020" /> **Figura 8.** Prototipo de alta fidelidad del módulo de favoritos de sitios turistícos. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=177-101&t=EWAa1BaimCCRmE1B-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
 
 
 | Criterio    | Revisión  |
@@ -220,7 +217,7 @@
 |                            | - El operador debe poder editar la información de sus sitios registrados. |
 |                            | - El operador solo puede gestionar los sitios que le pertenecen. |
 |                            | - El acceso a esta funcionalidad debe estar restringido a usuarios con rol de operador. ||                      
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="799" height="830" alt="Captura de pantalla 2026-03-19 085112" src="https://github.com/user-attachments/assets/3caa2f0e-bdd5-4006-8943-61d6dff8b8d3" /> <img width="799" height="809" alt="image" src="https://github.com/user-attachments/assets/3b386791-cae6-45fc-86d5-70023d078f6e" /> <img width="799" height="295" alt="Captura de pantalla 2026-03-19 090227" src="https://github.com/user-attachments/assets/032d2bbc-1b2d-4123-9043-aa6f4c9d6356" />  **Figura 9.** Prototipo de alta fidelidad del módulo de registro de sitio ecoturistico.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=211-559&t=Lr5YMeROpy20edww-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
+|**Prototipo de información detallado de sitios Ecoturísticos**|  <img width="799" height="830" alt="Screenshot" src="https://github.com/user-attachments/assets/3caa2f0e-bdd5-4006-8943-61d6dff8b8d3" /> <img width="799" height="809" alt="image" src="https://github.com/user-attachments/assets/3b386791-cae6-45fc-86d5-70023d078f6e" /> <img width="799" height="295" alt="Screenshot" src="https://github.com/user-attachments/assets/032d2bbc-1b2d-4123-9043-aa6f4c9d6356" /> **Figura 9.** Prototipo de alta fidelidad del módulo de registro de sitio ecoturistico.  [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=211-559&t=Lr5YMeROpy20edww-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
 
 
 | Criterio    | Revisión  |
@@ -242,7 +239,7 @@
 | **Criterios de aceptación**|- Como Operador quiero que la página de registro sea de tamaño ajustable a cualquier dispositivo|
 |                            |- Como operador, quiero que los eventos y actividades publicadas puedan ser vistas en el apartado de notificaciones personalizadas que verá el usuario.|
 |                            |- Como Operador, quiero poder publicar como mínimo nombre del evento, nombre del  sitio ecoturístico, horario, contacto y ubicación del lugar donde se realizará el evento u actividad. |                                                                                                                                          |                      
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="686" alt="image" src="https://github.com/user-attachments/assets/996bb915-3785-4ae0-892a-449cdaa3f479" />  **Figura 10.** Prototipo de alta fidelidad del módulo de crear evento. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=275-274&t=wdPqNomuulCmnjHl-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/996bb915-3785-4ae0-892a-449cdaa3f479" />  **Figura 10.** Prototipo de alta fidelidad del módulo de crear evento. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=275-274&t=wdPqNomuulCmnjHl-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
 
 
 | Criterio    | Revisión  |
@@ -265,7 +262,7 @@
 | **Criterios de aceptación**|- Como usuario deseo que las notificaciones también sean acordes a mis gustos, que previamente han sido evaluados por medio de otras funciones del software.|
 |                            |- Como usuario quiero que las notificaciones personalizadas estén en orden de prioridad en el apartado donde se almacenen.|
 |                            |-Como usuario deseo tener la opción de silenciar o dejar de recibir notificaciones que no sean de mi interés.|                                                                                                                                         
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="495" alt="image" src="https://github.com/user-attachments/assets/57b58875-9119-403c-8bfb-b04533c52bdc" />**Figura 11.** Prototipo de alta fidelidad del módulo de notificaciones. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=199-7&t=jJJ4gdFVzIeE5Qn6-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/57b58875-9119-403c-8bfb-b04533c52bdc" />**Figura 11.** Prototipo de alta fidelidad del módulo de notificaciones. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=199-7&t=jJJ4gdFVzIeE5Qn6-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
 
 
 
@@ -312,7 +309,7 @@
 |                            | - La información debe mostrarse de forma clara en el panel de estadísticas. |
 |                            | - Los datos deben corresponder únicamente a los sitios del operador autenticado. |
 |                            | - La interfaz debe ser adaptable a dispositivos móviles y de escritorio. |                                                                                                                                        
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="520" alt="image" src="https://github.com/user-attachments/assets/6b9614eb-aa81-44b1-a43a-6ca16ddacf57" /> **Figura 13.** Prototipo de alta fidelidad del módulo panel de estadisticas. [Ver protoripo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=131-595&t=2C0icjl082I3c1Pv-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="Captura de pantalla 2026-04-06 230207" src="https://github.com/user-attachments/assets/7b762289-e416-4a3e-9288-24e782272ed5" />**Figura 13.** Prototipo de alta fidelidad del módulo panel de estadisticas. [Ver protoripo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=131-595&t=2C0icjl082I3c1Pv-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
 | Dependencias | Base de datos con información de visitas, favoritos, calificaciones y comentarios. |
 | | Sistema de autenticación y control de roles (operador). |
 | | Relación entre operador y sus sitios ecoturísticos. |
@@ -338,7 +335,7 @@
 |                            | - La sección debe ser visible en la página principal o en la colección. |
 |                            | - La interfaz debe adaptarse a dispositivos móviles y de escritorio. |
 |                            | - Si el usuario no tiene preferencias configuradas, el sistema debe mostrar recomendaciones generales. |                                                                                                                                    
-|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="900" height="453" alt="image" src="https://github.com/user-attachments/assets/73776415-7cd9-45fd-8cd3-52158b3c0d2f"/> **Figura 14.** Prototipo de alta fidelidad del módulo colección sección de recomendaciones. [Ver protitipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=150-2&t=fCommxHFkBhbiRLp-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
+|**Prototipo de información detallado de sitios Ecoturísticos**| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/73776415-7cd9-45fd-8cd3-52158b3c0d2f"/> **Figura 14.** Prototipo de alta fidelidad del módulo colección sección de recomendaciones. [Ver protitipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=150-2&t=fCommxHFkBhbiRLp-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
 | Dependencias | | Sistema de autenticación de usuarios. |
 | | Módulo de preferencias del usuario. |
 | | Base de datos de sitios ecoturísticos. |
@@ -368,7 +365,7 @@
 |                             | - El usuario debe poder eliminar su cuenta. |
 |                             | - El acceso al perfil debe estar disponible únicamente para usuarios autenticados. |
 |                             | - La interfaz debe adaptarse a dispositivos móviles y de escritorio. |
-| **Prototipo de información detallado de sitios Ecoturísticos** | <img width="900" height="657" alt="image" src="https://github.com/user-attachments/assets/7cfdfd71-e0b1-4a6e-8044-fe1219d8635b" /> **Figura 15.** Prototipo de alta fidelidad del módulo de perfil de usuario. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=151-636&t=JqRGgp6Ciqsxe0Si-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| **Prototipo de información detallado de sitios Ecoturísticos** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/7cfdfd71-e0b1-4a6e-8044-fe1219d8635b" /> **Figura 15.** Prototipo de alta fidelidad del módulo de perfil de usuario. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=151-636&t=JqRGgp6Ciqsxe0Si-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
 | Dependencias  | Sistema de autenticación de usuarios. |
 |               | Base de datos de usuarios. |
 |               | Módulo de actualización de información y gestión de cuenta. |
@@ -395,7 +392,7 @@
 |                            | - El administrador debe poder visualizar la cantidad de eventos activos. |
 |                            | - Los datos deben mostrarse de forma clara en el panel de administración. |
 |                            | - La información debe actualizarse dinámicamente según los datos del sistema. |
-| **Prototipo de información detallado de sitios Ecoturísticos** | <img width="900" height="616" alt="image" src="https://github.com/user-attachments/assets/209a98c1-dd3a-400f-9a39-b2d90913d64c" /> **Figura 16.** Prototipo de alta fidelidad del panel de administración con indicadores del sistema. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=80-561&t=JQvzLOKocwHflCYV-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| **Prototipo de información detallado de sitios Ecoturísticos** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/209a98c1-dd3a-400f-9a39-b2d90913d64c" /> **Figura 16.** Prototipo de alta fidelidad del panel de administración con indicadores del sistema. [Ver prototipo](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=80-561&t=JQvzLOKocwHflCYV-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
 | Dependencias | Base de datos con información de usuarios, sitios y eventos. |
 |              | Sistema de autenticación y roles (solo administrador). |
 |              | Lógica de conteo y consulta de registros activos. |
